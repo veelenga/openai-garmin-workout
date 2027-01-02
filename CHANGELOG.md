@@ -1,5 +1,7 @@
 ## Unreleased
 
+* resolve open Dependabot alerts across dev dependencies (vite, cross-spawn, minimatch, domutils, css-what, js-yaml, brace-expansion)
+
 ## 1.1.0
 
 * add OpenAI-compatible provider support (custom base URL and model detection)
